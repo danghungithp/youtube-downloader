@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Downloader",
+  "description": "A web application to download video and audio from YouTube links. Paste a YouTube URL to get started.",
+  "requestFramePermissions": []
+}
